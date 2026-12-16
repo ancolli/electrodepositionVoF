@@ -15,7 +15,7 @@ The `electroDepositFlow` solver relies on the VoF implementation provided by [Tw
 To install and compile the solver:
 
 1. Download or clone the [TwoPhaseFlow repository](https://github.com/DLR-RY/TwoPhaseFlow).
-2. Place the `electroDepositFlow` directory inside the `solvers` directory of the TwoPhaseFlow installation.
+2. Place the `applications/utilities/solvers/electroDepositFlow` directory inside the `solver` directory of the TwoPhaseFlow installation.
 3. Compile the required TwoPhaseFlow libraries and components following the instructions provided in its README.
 4. Navigate to the `electroDepositFlow` directory and compile the solver using:
 
